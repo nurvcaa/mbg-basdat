@@ -1,7 +1,7 @@
 <?php
 session_start();
 /* Superadmin MBG–SPPG demo lokal. PHP native + PDO. */
-$DB = ['host'=>'localhost','name'=>'db_mbg_sppg','user'=>'root','pass'=>''];
+$DB = ['host'=>'sql103.infinityfree.com','name'=>'if0_43721891_db_mbg','user'=>'if0_43721891','pass'=>'rakha140908'];
 $TABLES = [
  'dashboard'=>['label'=>'Dashboard','icon'=>'▦','desc'=>'Ringkasan operasional program MBG'],
  'sppg'=>['label'=>'Data SPPG','icon'=>'⌂','desc'=>'Kelola satuan pelayanan pemenuhan gizi'],
